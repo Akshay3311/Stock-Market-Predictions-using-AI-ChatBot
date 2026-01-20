@@ -1,6 +1,7 @@
 streamlit
+yfinance
 pandas
 numpy
-requests
-scikit-learn
 plotly
+scikit-learn
+requests
